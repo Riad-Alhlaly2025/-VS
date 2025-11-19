@@ -1,0 +1,11 @@
+c:\users\pc\Documents\VB_Projects\Projects\WindowsApplicationDate_Teimr\WindowsApplicationDate_Teimr\bin\Debug\WindowsApplicationDate_Teimr.exe.config
+c:\users\pc\Documents\VB_Projects\Projects\WindowsApplicationDate_Teimr\WindowsApplicationDate_Teimr\bin\Debug\WindowsApplicationDate_Teimr.exe
+c:\users\pc\Documents\VB_Projects\Projects\WindowsApplicationDate_Teimr\WindowsApplicationDate_Teimr\bin\Debug\WindowsApplicationDate_Teimr.pdb
+c:\users\pc\Documents\VB_Projects\Projects\WindowsApplicationDate_Teimr\WindowsApplicationDate_Teimr\bin\Debug\WindowsApplicationDate_Teimr.xml
+c:\users\pc\Documents\VB_Projects\Projects\WindowsApplicationDate_Teimr\WindowsApplicationDate_Teimr\obj\Debug\WindowsApplicationDate_Teimr.vbprojResolveAssemblyReference.cache
+c:\users\pc\Documents\VB_Projects\Projects\WindowsApplicationDate_Teimr\WindowsApplicationDate_Teimr\obj\Debug\WindowsApplicationDate_Teimr.Form1.resources
+c:\users\pc\Documents\VB_Projects\Projects\WindowsApplicationDate_Teimr\WindowsApplicationDate_Teimr\obj\Debug\WindowsApplicationDate_Teimr.Resources.resources
+c:\users\pc\Documents\VB_Projects\Projects\WindowsApplicationDate_Teimr\WindowsApplicationDate_Teimr\obj\Debug\WindowsApplicationDate_Teimr.vbproj.GenerateResource.Cache
+c:\users\pc\Documents\VB_Projects\Projects\WindowsApplicationDate_Teimr\WindowsApplicationDate_Teimr\obj\Debug\WindowsApplicationDate_Teimr.exe
+c:\users\pc\Documents\VB_Projects\Projects\WindowsApplicationDate_Teimr\WindowsApplicationDate_Teimr\obj\Debug\WindowsApplicationDate_Teimr.xml
+c:\users\pc\Documents\VB_Projects\Projects\WindowsApplicationDate_Teimr\WindowsApplicationDate_Teimr\obj\Debug\WindowsApplicationDate_Teimr.pdb
